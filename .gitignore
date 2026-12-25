@@ -63,7 +63,7 @@ __pycache__/
 *.pyc
 .venv/
 
-# --- Held back until the trial runs are done ---
+# --- Answers stay out until the runs are done. The kit is shared only as pilot-kit.zip ---
 [Ss][Ee][Aa][Ll][Ee][Dd]*
 tester-only/
 starting-copy/

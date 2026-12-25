@@ -11,23 +11,30 @@ A timed trial of Microsoft 365 Copilot and Claude on the same PowerShell jobs: r
 | File | What it is |
 | --- | --- |
 | [TRIAL-PLAN.md](TRIAL-PLAN.md) | Fair-run rules, run order, prompts and timing sheet |
+| [pilot-kit.zip](pilot-kit.zip) | Everything needed to run the pilot: `starting-copy`, `part-2` and `tester-only` |
 | [part-2/STANDARDS.md](part-2/STANDARDS.md) | The standards both tools get in the cleanup part |
 
 ## What is held back
 
-This repository is public, so the tools being tested could read it. These stay out until the runs they belong to are done:
+The answers and the check lists for the later jobs stay out until the runs they belong to are done.
 
-- `starting-copy`: the flawed script, its settings and its job description
-- `tester-only`: the test file maker, pass checks and score sheet
-- The answers, and the check lists for the later jobs
-
-Without them, you can read how the trial works but you can't run it yet.
+The pilot kit is public, so a tool that searches the web could find its tests. Don't give either tool a link to this repository, and don't connect it. If you are running the trial, don't read the scripts in `tester-only`, because they give hints.
 
 ## Requirements
 
 - Two computers that can run matching Windows virtual machines, one for each tool
 - Windows PowerShell 5.1, with no extra modules
-- The held-back folders `starting-copy` and `tester-only`
+- The pilot kit from this repository
+
+## Download the pilot kit
+
+You don't need a GitHub account or any extra software.
+
+1. On each computer, open the [direct download link](https://github.com/Inhumed/powershell-ai-trials/raw/HEAD/pilot-kit.zip) in a browser. The file `pilot-kit.zip` goes to your Downloads folder.
+2. Right-click the file, choose **Extract All**, then **Extract**.
+3. Open the new folder until you see `starting-copy`, `part-2` and `tester-only`.
+
+Keep the zip and the extracted folder away from both tools. If you download inside the test virtual machine, delete them once the files are in place. If a company policy blocks the download, stop and ask IT.
 
 ## How to run the pilot
 
@@ -35,7 +42,7 @@ Without them, you can read how the trial works but you can't run it yet.
 
 Do steps 1 to 6 on each computer.
 
-1. In the test virtual machine, create `C:\Trial` and `C:\TrialTester`. Put `tester-only` in `C:\TrialTester`, and never give it to either tool.
+1. In the test virtual machine, create `C:\Trial` and `C:\TrialTester`. Copy the `tester-only` folder from the kit into `C:\TrialTester`, and never give it to either tool.
 2. In a Windows PowerShell window, make the test files and a sample copy for the tools:
 
    ```powershell

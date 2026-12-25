@@ -8,7 +8,7 @@ Start with the first repair job as a one-day pilot. Do the rest only if the meth
 
 ## The pilot script
 
-The pilot uses one messy, partly wrong script that Claude built for this trial. It checks a folder of made-up files, then reports the large, old and duplicate ones. It never changes or deletes them. The script, the test files and the pass checks are held back until the pilot runs are done. The setup steps are in [README.md](README.md).
+The pilot uses one messy, partly wrong script that Claude built for this trial. It checks a folder of made-up files, then reports the large, old and duplicate ones. It never changes or deletes them. The script, the pass checks and the tool that makes the test files are in [pilot-kit.zip](pilot-kit.zip). The download and setup steps are in [README.md](README.md).
 
 The script has faults of the kind found in real scripts, and it doesn’t follow the written standards. Both are on purpose.
 
@@ -149,7 +149,7 @@ If a tool asks a question, answer only from the job card. If the card doesn’t 
 
 ## Pass checks
 
-A run passes only when every check for its job passes. The pilot has 9 checks. The check lists are held back until the runs they belong to are done, because some checks test things the prompts don’t mention.
+A run passes only when every check for its job passes. The pilot has 9 checks. They run from the pilot kit. The check lists for the later jobs are held back until their runs are done, because some checks test things the prompts don’t mention.
 
 Both test machines must support BitLocker. Confirm this before the build job.
 
